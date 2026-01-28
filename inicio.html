@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início Dihana</title>
+    <!--Aqui entra o CSS do bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+</head>
+<body>
+    <!--Aqui entra o javascript do bootstrap (usado apenas para o carrossel de imagens funcionar)-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <!--Esta parte cria o Nav, com o nome do Hotel e a aba de pesquisa-->
+    <header style="background-color: gainsboro;">
+    <nav class="navbar bg-body-tertiary">
+        <div class="container-fluid" style="background-color: gainsboro;">
+          <a class="navbar-brand" style="margin-top: 10px; font-family: 'Playfair Display', serif;"></a>
+          <a class="navbar-brand" href="cadastro.html" style="margin-top: 10px; font-family: 'Playfair Display', serif; text-align: center;">Cadastrar</a>
+        </div>
+      </nav>
+    </header>
+      <!--Aqui inicia um carrossel de imagens. Essa primeira div possui o código dos botões para alterar as imagens-->
+      <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="Hotel 1.webp" class="rounded mx-auto d-block" width="800" height="400" alt="Imagem redimensionada">
+          </div>
+        </div>
+      </div>
+
+
+        <!-- A proxima div foi feita apenas para criar um texto para separar as imagens do hotel dos quartos que podem ser selecionados -->
+        <div style="background-color: gainsboro; margin-top: 100px;">
+        <figure class="text-center">
+            <blockquote class="blockquote">
+              <h1 style="margin-top: 10px; font-family: 'Playfair Display', serif;">Encontre um Quarto</h1>
+            </blockquote>
+          </figure>
+        </div>
+          
+          <!-- Suíte Luxo -->
+          <div style="display: flex; align-items: flex-start; margin: 30px 20px;">
+            <div id="carouselMaster" class="carousel slide" style="width: 500px; height: 300px; margin-right: 20px;">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="suiteluxo2.png" class="d-block w-100 h-100" alt="Imagem redimensionada" style="object-fit: cover;">
+                </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselMaster" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselMaster" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          
+              <!-- Botão Luxo -->
+            </div>
+            <div>
+              <h1 style="margin-top: 10px; margin-top: 10px; font-family: 'Playfair Display', serif;">Suíte Luxo</h1>
+              <a href="suiteluxo.html" style="display: inline-block; margin-top: 10px; padding: 10px 20px; background-color: gainsboro; color: black; text-decoration: none; border-radius: 5px;">
+                Alugar Estadia
+              </a>
+            </div>
+          </div>
+          
+          <!-- Suíte Presidencial -->
+          <div style="display: flex; align-items: flex-start; margin: 30px 20px; flex-direction: row-reverse;">
+            <div id="carouselPresidencial" class="carousel slide" style="width: 500px; height: 300px; margin-left: 20px;">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="suitepresidencial.png" class="d-block w-100" alt="Imagem redimensionada">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselPresidencial" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselPresidencial" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+            <!-- Botão Presidencial -->
+            <div>
+              <h1 style="margin-top: 10px; margin-top: 10px; font-family: 'Playfair Display', serif;">Suíte Presidencial</h1>
+              <a href="suitepresidencial.html" style="display: inline-block; margin-top: 10px; padding: 10px 20px; background-color: gainsboro; color: black; text-decoration: none; border-radius: 5px;">
+                Alugar Estadia
+              </a>
+            </div>
+          </div>
+          <footer class="bg-light py-4 text-center">
+            <p class="mb-0">© 2025 Hotel Dihana</p>
+          </footer>
+
+</body>
+</html>
